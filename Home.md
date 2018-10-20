@@ -7,10 +7,11 @@ Welcome to the Chariots-of-Trails wiki!
 
 # Helpful tutorials
 * https://scotch.io/tutorials/build-a-secure-to-do-app-with-vuejs-aspnet-core-and-okta
+* https://docs.microsoft.com/en-us/dotnet/core/docker/building-net-docker-images
 
 # Docker
 ### Build the docker image
-sudo docker build -t chariots-of-trails .
+`sudo docker build -t chariots-of-trails .`
 
 ### run the container
-sudo docker run --rm -it -p 5000:80 chariots-of-trails
+`sudo docker run --rm -it -p 5000:80 chariots-of-trails`
