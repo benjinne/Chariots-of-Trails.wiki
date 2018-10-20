@@ -15,3 +15,5 @@ Welcome to the Chariots-of-Trails wiki!
 
 ### run the container
 `sudo docker run --rm -it -p 5000:80 chariots-of-trails`
+
+# Elastic Beanstalk
