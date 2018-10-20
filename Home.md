@@ -1,0 +1,9 @@
+Welcome to the Chariots-of-Trails wiki!
+
+# Links for dev tools
+* https://github.com/MarkPieszak/aspnetcore-Vue-starter
+* https://nodejs.org/en/
+* https://www.microsoft.com/net/learn/dotnet/hello-world-tutorial
+
+# Helpful tutorials
+* https://scotch.io/tutorials/build-a-secure-to-do-app-with-vuejs-aspnet-core-and-okta
