@@ -17,3 +17,4 @@ Welcome to the Chariots-of-Trails wiki!
 `sudo docker run --rm -it -p 5000:80 chariots-of-trails`
 
 # Elastic Beanstalk
+https://github.com/hopsoft/relay/wiki/How-to-Deploy-Docker-apps-to-Elastic-Beanstalk
